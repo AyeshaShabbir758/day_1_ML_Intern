@@ -1,4 +1,4 @@
-Absolutely. Here is a more **professional, structured, and GitHub-ready version** of your Iris classification pipeline. I’ve kept your actual workflow and result (**93% accuracy**) while improving the technical wording and presentation.
+
 
 # 🌸 Iris Flower Classification using Decision Tree
 
@@ -378,4 +378,4 @@ This project demonstrates a complete **end-to-end supervised machine learning cl
 
 Although the Iris dataset is relatively small and simple, it provides an excellent foundation for understanding the fundamental workflow used in larger machine learning projects.
 
-This version is ready to paste into your **`README.md`**. If you want, you can also add a screenshot of your **93% accuracy output** and your notebook to make the GitHub repository look more complete and professional.
+
